@@ -2,7 +2,7 @@
   "name": "react_project_1",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://Vishwanathsk.github.io/React_project_1",
+  "homepage": "https://Vishwanathsk.github.io/react_project_1",
   "type": "module",
   "scripts": {
     "dev": "vite",
